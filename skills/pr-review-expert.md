@@ -1,0 +1,7 @@
+---
+tipo: skill
+origem: plugin:engineering-advanced-skills
+descricao: Use when the user asks to review pull requests, analyze code changes, check for security issues in PRs, or assess code quality of diffs.
+categoria: outros
+---
+# pr-review-expert

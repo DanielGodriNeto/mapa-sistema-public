@@ -1,0 +1,15 @@
+---
+tipo: projeto
+repo: DanielGodriNeto/Godri-Culling
+visibilidade: PUBLIC
+ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
+stack: [java/gradle, java, python]
+categoria: minecraft
+estado: ativo
+---
+# Performance
+
+## Resumo
+GPU Terrain: mod para Minecraft 26.2 em Java 25 que renderiza o terreno com culling feito na GPU (OpenGL 4.5). Tem README, docs e ferramentas em tools.
+
+## Relacionados
