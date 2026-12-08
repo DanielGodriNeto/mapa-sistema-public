@@ -2,8 +2,8 @@
 tipo: projeto
 repo: DanielGodriNeto/Crescimento-em-Tecnologia
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
-stack: [html, javascript]
+ultimo_commit: 2026-12-08 docs - add reusable CATALOGAR-CURSOS.md playbook for 110% course cataloging
+stack: [html, python, javascript]
 categoria: carreira
 estado: ativo
 ---

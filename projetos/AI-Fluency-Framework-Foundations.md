@@ -1,0 +1,18 @@
+---
+tipo: projeto
+repo: DanielGodriNeto/AI-Fluency-Framework-Foundations
+visibilidade: PUBLIC
+ultimo_commit: 2026-12-08 docs(readme) - add course showcase README with completion badge and lesson index
+stack: [html]
+categoria: estudos
+estado: concluido
+---
+# AI-Fluency-Framework-Foundations
+
+## Resumo
+Repositório de estudo e badge do curso **AI Fluency: Framework and Foundations** (Claude Academy / Anthropic) no padrão 110%: 13 notas atômicas Obsidian com transcrições e simulados, 10 questões oficiais comentadas, catálogo estruturado de 11 vídeos do YouTube (`videos.json`), cheatsheet de 1 página, 33 flashcards Anki (`.csv`) e app `mapa-interativo.html` (Blueprint Mono) com grafo, **4D Prompt Lab** e prova cronometrada de 25 questões.
+
+## Relacionados
+- [[AWS-Cloud-Practitioner-Essentials]]
+- [[Crescimento-em-Tecnologia]]
+- [[Resume-Portifolio-Vagas]]

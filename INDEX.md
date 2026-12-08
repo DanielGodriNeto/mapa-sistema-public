@@ -2,17 +2,21 @@
 
 Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 
-36 projetos, 102 skills.
+38 projetos, 102 skills.
 
 ## Projetos
 
 ### carreira
 
-- [[projetos/Crescimento-em-Tecnologia|Crescimento-em-Tecnologia]] — ativo · PUBLIC · [html, javascript]
+- [[projetos/Crescimento-em-Tecnologia|Crescimento-em-Tecnologia]] — ativo · PUBLIC · [html, python, javascript]
 - [[projetos/DanielGodriNeto|DanielGodriNeto]] — ativo · PUBLIC · [python]
 - [[projetos/job-bot-public|job-bot-public]] — ativo · PUBLIC · [python, powershell]
 - [[projetos/Resume-Portifolio|Resume-Portifolio]] — ativo · PUBLIC · [javascript, html, python]
 - [[projetos/Resume-Portifolio-Claude|Resume-Portifolio-Claude]] — ativo · PUBLIC · [javascript, html, python]
+
+### estudos
+
+- [[projetos/AI-Fluency-Framework-Foundations|AI-Fluency-Framework-Foundations]] — concluido · PUBLIC · [html]
 
 ### faculdade
 
@@ -29,6 +33,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 - [[projetos/context-coach|context-coach]] — ativo · PUBLIC · [typescript]
 - [[projetos/daf|daf]] — ativo · PUBLIC · [html]
 - [[projetos/godrify|godrify]] — ativo · PUBLIC · [rust]
+- [[projetos/pulsehook-api|pulsehook-api]] — ativo · PUBLIC · [python]
 - [[projetos/sharex-ai-study|sharex-ai-study]] — ativo · PUBLIC · [python, powershell]
 - [[projetos/smart-shuffle-for-spicetify|smart-shuffle-for-spicetify]] — ativo · PUBLIC · [javascript, powershell, python]
 
@@ -62,7 +67,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 ### outros
 
 - [[projetos/AWS-Cloud-Practitioner-Essentials|AWS-Cloud-Practitioner-Essentials]] — a-definir · PUBLIC · [html]
-- [[projetos/tandem|tandem]] — a-definir · PUBLIC · [html]
+- [[projetos/tandem|tandem]] — a-definir · PUBLIC · [rust, javascript, powershell]
 
 ### terceiros
 
