@@ -2,7 +2,7 @@
 
 Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 
-34 projetos, 102 skills.
+36 projetos, 102 skills.
 
 ## Projetos
 
@@ -58,6 +58,11 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 ### negocios
 
 - [[projetos/overreact|overreact]] — ativo · PUBLIC · [python, powershell]
+
+### outros
+
+- [[projetos/AWS-Cloud-Practitioner-Essentials|AWS-Cloud-Practitioner-Essentials]] — a-definir · PUBLIC · [html]
+- [[projetos/tandem|tandem]] — a-definir · PUBLIC · [html]
 
 ### terceiros
 
