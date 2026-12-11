@@ -1,0 +1,16 @@
+---
+tipo: projeto
+repo: DanielGodriNeto/godri
+visibilidade: PUBLIC
+ultimo_commit: 2026-12-11 docs(handoff) - note the local folder rename to godri
+stack: [rust, javascript, html]
+categoria: outros
+estado: a-definir
+---
+# Godri
+
+## Resumo
+Godri é um navegador híbrido para Windows: a interface roda em WebView2, as páginas rodam no Servo (motor em Rust) quando ele aguenta e no Chromium (WebView2) quando o site precisa. "Tandem" foi o nome antigo; o repo (DanielGodriNeto/godri) e a pasta local (`Documents\Github\godri`, worktrees em `godri-worktrees`) foram renomeados em 2026-12-11. O Modo IA agora pede o sim do usuário em todo `eval`, com o código na caixa (`docs/AI-MODE.md`).
+Estado e pendências: `HANDOFF-godri.md` no repo. Migração de dados do nome antigo: `app/src/migrate.rs`.
+
+## Relacionados
