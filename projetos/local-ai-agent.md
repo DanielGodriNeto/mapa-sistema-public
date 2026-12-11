@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/local-ai-agent
 visibilidade: PUBLIC
-ultimo_commit: 2026-10-17 feat(voice) - run Whisper on an NVIDIA GPU when available, CPU otherwise
+ultimo_commit: 2026-12-08 test(diligence) - add pytest suite for PII/secret scanning and redaction
 stack: [python, powershell]
 categoria: ia-agentes
 estado: ativo

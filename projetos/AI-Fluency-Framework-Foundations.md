@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/AI-Fluency-Framework-Foundations
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-08 docs(readme) - add course showcase README with completion badge and lesson index
+ultimo_commit: 2026-12-08 fix(app) - render newlines cleanly in Prompt Diff and prevent YT button wrap
 stack: [html]
 categoria: estudos
 estado: concluido

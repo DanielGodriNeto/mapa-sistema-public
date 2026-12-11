@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/Crescimento-em-Tecnologia
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-08 docs - add reusable CATALOGAR-CURSOS.md playbook for 110% course cataloging
+ultimo_commit: 2026-12-08 docs(playbook) - enforce per-layer atomic commits aligned with PADRAO-ESTUDO.md
 stack: [html, python, javascript]
 categoria: carreira
 estado: ativo

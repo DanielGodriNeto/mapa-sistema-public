@@ -2,7 +2,7 @@
 
 Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 
-38 projetos, 102 skills.
+39 projetos, 102 skills.
 
 ## Projetos
 
@@ -67,7 +67,8 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 ### outros
 
 - [[projetos/AWS-Cloud-Practitioner-Essentials|AWS-Cloud-Practitioner-Essentials]] — a-definir · PUBLIC · [html]
-- [[projetos/tandem|tandem]] — a-definir · PUBLIC · [rust, javascript, powershell]
+- [[projetos/honeyfile-guard|honeyfile-guard]] — a-definir · PUBLIC · [python, powershell]
+- [[projetos/tandem|tandem]] — a-definir · PUBLIC · [rust, javascript, html]
 
 ### terceiros
 
