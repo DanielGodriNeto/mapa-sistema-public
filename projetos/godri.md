@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/godri
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-11 docs(handoff) - note the local folder rename to godri
+ultimo_commit: 2026-12-12 Merge docs/research-2 - research for issues 10, 48 and 53
 stack: [rust, javascript, html]
 categoria: outros
 estado: a-definir

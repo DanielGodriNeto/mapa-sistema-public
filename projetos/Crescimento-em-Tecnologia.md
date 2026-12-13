@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/Crescimento-em-Tecnologia
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-08 docs(playbook) - enforce per-layer atomic commits aligned with PADRAO-ESTUDO.md
+ultimo_commit: 2026-12-13 docs(handoff) - add catalogation handoff for HackerRank SQL Basic
 stack: [html, python, javascript]
 categoria: carreira
 estado: ativo

@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/DanielGodriNeto
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
+ultimo_commit: 2026-12-13 docs(badges) - add HackerRank SQL (Basic) verifiable badge section
 stack: [python]
 categoria: carreira
 estado: ativo

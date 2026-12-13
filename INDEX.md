@@ -2,7 +2,7 @@
 
 Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 
-39 projetos, 102 skills.
+41 projetos, 102 skills.
 
 ## Projetos
 
@@ -17,6 +17,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 ### estudos
 
 - [[projetos/AI-Fluency-Framework-Foundations|AI-Fluency-Framework-Foundations]] — concluido · PUBLIC · [html]
+- [[projetos/HackerRank-SQL-Basic|HackerRank-SQL-Basic]] — concluido · PUBLIC · [python, html, sql]
 
 ### faculdade
 
@@ -69,6 +70,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 - [[projetos/AWS-Cloud-Practitioner-Essentials|AWS-Cloud-Practitioner-Essentials]] — a-definir · PUBLIC · [html]
 - [[projetos/godri|godri]] — a-definir · PUBLIC · [rust, javascript, html]
 - [[projetos/honeyfile-guard|honeyfile-guard]] — a-definir · PUBLIC · [python, powershell]
+- [[projetos/inbox-cursos-clipper|inbox-cursos-clipper]] — a-definir · PUBLIC · [javascript]
 
 ### terceiros
 
