@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/badgify
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-13 docs - add README with install and usage
+ultimo_commit: 2026-12-13 docs(readme) - add rendered example badge
 stack: [python]
 categoria: carreira
 estado: ativo

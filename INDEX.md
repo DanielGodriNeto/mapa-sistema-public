@@ -68,7 +68,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 
 ### outros
 
-- [[projetos/AWS-Cloud-Practitioner-Essentials|AWS-Cloud-Practitioner-Essentials]] — a-definir · PUBLIC · [html]
+- [[projetos/AWS-Cloud-Practitioner-Essentials|AWS-Cloud-Practitioner-Essentials]] — concluido · PUBLIC · [html]
 - [[projetos/godri|godri]] — a-definir · PUBLIC · [rust, javascript, html]
 - [[projetos/honeyfile-guard|honeyfile-guard]] — a-definir · PUBLIC · [python, powershell]
 - [[projetos/inbox-cursos-clipper|inbox-cursos-clipper]] — a-definir · PUBLIC · [javascript]

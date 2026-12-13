@@ -7,7 +7,7 @@ stack: [python]
 categoria: carreira
 estado: ativo
 apelidos: daniel godri neto, danielgodrineto, perfil github, profile readme, meu perfil, badges, certificados, portfolio, readme do perfil
-proximo_passo: verificar
+proximo_passo: verificar push e render no GitHub
 ---
 # DanielGodriNeto
 

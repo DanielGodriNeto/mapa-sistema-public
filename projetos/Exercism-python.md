@@ -7,7 +7,7 @@ stack: [python]
 categoria: terceiros
 estado: ativo
 apelidos: exercism python, exercismpython, exercism-python
-proximo_passo: verificar
+proximo_passo: verificar com o usuário
 ---
 # Exercism-python
 

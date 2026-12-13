@@ -2,12 +2,12 @@
 tipo: projeto
 repo: DanielGodriNeto/Crescimento-em-Tecnologia
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-13 feat(scripts) - add official LinkedIn REST API v202610 OAuth publisher
+ultimo_commit: 2026-12-13 docs(claude) - add project context
 stack: [html, python, javascript]
 categoria: carreira
 estado: ativo
 apelidos: crescimento em tecnologia, crescimentoemtecnologia, crescimento-em-tecnologia
-proximo_passo: verificar
+proximo_passo: publicar badges retroativos dos cursos concluídos e seguir a fila em inbox-cursos (HackerRank REST API Intermediate primeiro)
 ---
 # Crescimento-em-Tecnologia
 
