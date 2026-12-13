@@ -187,3 +187,327 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 - [[skills/create-toolset|create-toolset]] (plugin:unreal-engine-skills-for-claude-code) — Use this skill when authoring or extending an Unreal Engine toolset, a class of static, AI-callable functions 
 - [[skills/unreal-mcp|unreal-mcp]] (plugin:unreal-engine-skills-for-claude-code) — Use this skill to perform actions inside an Unreal Engine project via a live-editor MCP connection. Trigger wh
 - [[skills/unreal-skill|unreal-skill]] (plugin:unreal-engine-skills-for-claude-code) — Use this skill when creating, editing, or reviewing an Unreal Engine Agent Skill, a named bundle of instructio
+
+## Apelidos
+
+| Apelido | Nota |
+|---|---|
+| add and validate guardian developer semgrep rule | [[skills/add-and-validate-guardian-developer-semgrep-rule|add-and-validate-guardian-developer-semgrep-rule]] |
+| addandvalidateguardiandevelopersemgreprule | [[skills/add-and-validate-guardian-developer-semgrep-rule|add-and-validate-guardian-developer-semgrep-rule]] |
+| adversarial reviewer | [[skills/adversarial-reviewer|adversarial-reviewer]] |
+| adversarialreviewer | [[skills/adversarial-reviewer|adversarial-reviewer]] |
+| agent designer | [[skills/agent-designer|agent-designer]] |
+| agent workflow designer | [[skills/agent-workflow-designer|agent-workflow-designer]] |
+| agentdesigner | [[skills/agent-designer|agent-designer]] |
+| agentworkflowdesigner | [[skills/agent-workflow-designer|agent-workflow-designer]] |
+| agua e alimento | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
+| ai fluency framework foundations | [[projetos/AI-Fluency-Framework-Foundations|AI-Fluency-Framework-Foundations]] |
+| ai security | [[skills/ai-security|ai-security]] |
+| ai study overlay | [[projetos/sharex-ai-study|sharex-ai-study]] |
+| aifluencyframeworkfoundations | [[projetos/AI-Fluency-Framework-Foundations|AI-Fluency-Framework-Foundations]] |
+| aisecurity | [[skills/ai-security|ai-security]] |
+| akko he tool | [[projetos/akko-he-tool|akko-he-tool]] |
+| akko-he-tool | [[projetos/akko-he-tool|akko-he-tool]] |
+| akkohetool | [[projetos/akko-he-tool|akko-he-tool]] |
+| api design reviewer | [[skills/api-design-reviewer|api-design-reviewer]] |
+| api test suite builder | [[skills/api-test-suite-builder|api-test-suite-builder]] |
+| apidesignreviewer | [[skills/api-design-reviewer|api-design-reviewer]] |
+| apitestsuitebuilder | [[skills/api-test-suite-builder|api-test-suite-builder]] |
+| ascii lab | [[projetos/ascii-lab|ascii-lab]] |
+| ascii-lab | [[projetos/ascii-lab|ascii-lab]] |
+| asciilab | [[projetos/ascii-lab|ascii-lab]] |
+| asteroids no scratch | [[projetos/asteroids-scratch|asteroids-scratch]] |
+| asteroids scratch | [[projetos/asteroids-scratch|asteroids-scratch]] |
+| asteroidsscratch | [[projetos/asteroids-scratch|asteroids-scratch]] |
+| aula agentes ia | [[projetos/aula-agentes-ia|aula-agentes-ia]] |
+| aulaagentesia | [[projetos/aula-agentes-ia|aula-agentes-ia]] |
+| aws cloud practitioner essentials | [[projetos/AWS-Cloud-Practitioner-Essentials|AWS-Cloud-Practitioner-Essentials]] |
+| aws solution architect | [[skills/aws-solution-architect|aws-solution-architect]] |
+| awscloudpractitioneressentials | [[projetos/AWS-Cloud-Practitioner-Essentials|AWS-Cloud-Practitioner-Essentials]] |
+| awssolutionarchitect | [[skills/aws-solution-architect|aws-solution-architect]] |
+| azure cloud architect | [[skills/azure-cloud-architect|azure-cloud-architect]] |
+| azurecloudarchitect | [[skills/azure-cloud-architect|azure-cloud-architect]] |
+| badges | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
+| brag | [[skills/brag|brag]] |
+| brag slim | [[skills/brag-slim|brag-slim]] |
+| bragslim | [[skills/brag-slim|brag-slim]] |
+| brainstorming | [[skills/brainstorming|brainstorming]] |
+| browser automation | [[skills/browser-automation|browser-automation]] |
+| browserautomation | [[skills/browser-automation|browser-automation]] |
+| candidaturas publico | [[projetos/job-bot-public|job-bot-public]] |
+| certificados | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
+| changelog generator | [[skills/changelog-generator|changelog-generator]] |
+| changeloggenerator | [[skills/changelog-generator|changelog-generator]] |
+| chaos engineering | [[skills/chaos-engineering|chaos-engineering]] |
+| chaosengineering | [[skills/chaos-engineering|chaos-engineering]] |
+| ci cd pipeline builder | [[skills/ci-cd-pipeline-builder|ci-cd-pipeline-builder]] |
+| cicdpipelinebuilder | [[skills/ci-cd-pipeline-builder|ci-cd-pipeline-builder]] |
+| claude skills | [[projetos/claude-skills|claude-skills]] |
+| claudeskills | [[projetos/claude-skills|claude-skills]] |
+| clone spotify | [[projetos/godrify|godrify]] |
+| cloud security | [[skills/cloud-security|cloud-security]] |
+| cloudsecurity | [[skills/cloud-security|cloud-security]] |
+| cobblemon mega showdown | [[projetos/CobblemonMegaShowdown|CobblemonMegaShowdown]] |
+| cobblemonmegashowdown | [[projetos/CobblemonMegaShowdown|CobblemonMegaShowdown]] |
+| code reviewer | [[skills/code-reviewer|code-reviewer]] |
+| codebase onboarding | [[skills/codebase-onboarding|codebase-onboarding]] |
+| codebaseonboarding | [[skills/codebase-onboarding|codebase-onboarding]] |
+| codereviewer | [[skills/code-reviewer|code-reviewer]] |
+| competicao | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
+| context coach | [[projetos/context-coach|context-coach]] |
+| context-coach | [[projetos/context-coach|context-coach]] |
+| contextcoach | [[projetos/context-coach|context-coach]] |
+| create toolset | [[skills/create-toolset|create-toolset]] |
+| createtoolset | [[skills/create-toolset|create-toolset]] |
+| crescimento em tecnologia | [[projetos/Crescimento-em-Tecnologia|Crescimento-em-Tecnologia]] |
+| crescimento-em-tecnologia | [[projetos/Crescimento-em-Tecnologia|Crescimento-em-Tecnologia]] |
+| crescimentoemtecnologia | [[projetos/Crescimento-em-Tecnologia|Crescimento-em-Tecnologia]] |
+| cs2 trader extension | [[projetos/cs2-trader-extension|cs2-trader-extension]] |
+| cs2traderextension | [[projetos/cs2-trader-extension|cs2-trader-extension]] |
+| curriculo | [[projetos/Resume-Portifolio|Resume-Portifolio]] |
+| curriculo claude | [[projetos/Resume-Portifolio-Claude|Resume-Portifolio-Claude]] |
+| daf | [[projetos/daf|daf]] |
+| daf + whisper | [[projetos/daf|daf]] |
+| daniel godri neto | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
+| daniel godri neto — portfolio | [[projetos/Resume-Portifolio|Resume-Portifolio]] |
+| danielgodrineto | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
+| database designer | [[skills/database-designer|database-designer]] |
+| database schema designer | [[skills/database-schema-designer|database-schema-designer]] |
+| databasedesigner | [[skills/database-designer|database-designer]] |
+| databaseschemadesigner | [[skills/database-schema-designer|database-schema-designer]] |
+| dependency auditor | [[skills/dependency-auditor|dependency-auditor]] |
+| dependencyauditor | [[skills/dependency-auditor|dependency-auditor]] |
+| diagnosing superpowers | [[skills/diagnosing-superpowers|diagnosing-superpowers]] |
+| diagnosingsuperpowers | [[skills/diagnosing-superpowers|diagnosing-superpowers]] |
+| dispatching parallel agents | [[skills/dispatching-parallel-agents|dispatching-parallel-agents]] |
+| dispatchingparallelagents | [[skills/dispatching-parallel-agents|dispatching-parallel-agents]] |
+| email template builder | [[skills/email-template-builder|email-template-builder]] |
+| emailtemplatebuilder | [[skills/email-template-builder|email-template-builder]] |
+| engineering advanced skills | [[skills/engineering-advanced-skills|engineering-advanced-skills]] |
+| engineering skills | [[skills/engineering-skills|engineering-skills]] |
+| engineeringadvancedskills | [[skills/engineering-advanced-skills|engineering-advanced-skills]] |
+| engineeringskills | [[skills/engineering-skills|engineering-skills]] |
+| env secrets manager | [[skills/env-secrets-manager|env-secrets-manager]] |
+| envsecretsmanager | [[skills/env-secrets-manager|env-secrets-manager]] |
+| epic design | [[skills/epic-design|epic-design]] |
+| epicdesign | [[skills/epic-design|epic-design]] |
+| executing plans | [[skills/executing-plans|executing-plans]] |
+| executingplans | [[skills/executing-plans|executing-plans]] |
+| exercism python | [[projetos/Exercism-python|Exercism-python]] |
+| exercism-python | [[projetos/Exercism-python|Exercism-python]] |
+| exercismpython | [[projetos/Exercism-python|Exercism-python]] |
+| exercize 8 functions | [[projetos/Exercize 8 functions|Exercize 8 functions]] |
+| exercize8functions | [[projetos/Exercize 8 functions|Exercize 8 functions]] |
+| feature flags architect | [[skills/feature-flags-architect|feature-flags-architect]] |
+| featureflagsarchitect | [[skills/feature-flags-architect|feature-flags-architect]] |
+| finishing a development branch | [[skills/finishing-a-development-branch|finishing-a-development-branch]] |
+| finishingadevelopmentbranch | [[skills/finishing-a-development-branch|finishing-a-development-branch]] |
+| focused fix | [[skills/focused-fix|focused-fix]] |
+| focusedfix | [[skills/focused-fix|focused-fix]] |
+| frontend design | [[skills/frontend-design|frontend-design]] |
+| frontenddesign | [[skills/frontend-design|frontend-design]] |
+| full page screenshot | [[skills/full-page-screenshot|full-page-screenshot]] |
+| fullpagescreenshot | [[skills/full-page-screenshot|full-page-screenshot]] |
+| gcp cloud architect | [[skills/gcp-cloud-architect|gcp-cloud-architect]] |
+| gcpcloudarchitect | [[skills/gcp-cloud-architect|gcp-cloud-architect]] |
+| git worktree manager | [[skills/git-worktree-manager|git-worktree-manager]] |
+| gitworktreemanager | [[skills/git-worktree-manager|git-worktree-manager]] |
+| godri | [[projetos/godri|godri]] |
+| godrify | [[projetos/godrify|godrify]] |
+| gpu terrain | [[projetos/Performance|Performance]] |
+| hacker rank sql basic | [[projetos/HackerRank-SQL-Basic|HackerRank-SQL-Basic]] |
+| hackerranksqlbasic | [[projetos/HackerRank-SQL-Basic|HackerRank-SQL-Basic]] |
+| honeyfile guard | [[projetos/honeyfile-guard|honeyfile-guard]] |
+| honeyfileguard | [[projetos/honeyfile-guard|honeyfile-guard]] |
+| inbox cursos clipper | [[projetos/inbox-cursos-clipper|inbox-cursos-clipper]] |
+| inboxcursosclipper | [[projetos/inbox-cursos-clipper|inbox-cursos-clipper]] |
+| incident commander | [[skills/incident-commander|incident-commander]] |
+| incident response | [[skills/incident-response|incident-response]] |
+| incidentcommander | [[skills/incident-commander|incident-commander]] |
+| incidentresponse | [[skills/incident-response|incident-response]] |
+| install mfw | [[skills/install-mfw|install-mfw]] |
+| installmfw | [[skills/install-mfw|install-mfw]] |
+| interview system designer | [[skills/interview-system-designer|interview-system-designer]] |
+| interviewsystemdesigner | [[skills/interview-system-designer|interview-system-designer]] |
+| iwpi | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
+| job bot public | [[projetos/job-bot-public|job-bot-public]] |
+| jobbotpublic | [[projetos/job-bot-public|job-bot-public]] |
+| jogo battleship | [[projetos/Jogo-battleship|Jogo-battleship]] |
+| jogo-battleship | [[projetos/Jogo-battleship|Jogo-battleship]] |
+| jogobattleship | [[projetos/Jogo-battleship|Jogo-battleship]] |
+| koi ascii | [[projetos/koi-ascii|koi-ascii]] |
+| koi-ascii | [[projetos/koi-ascii|koi-ascii]] |
+| koiascii | [[projetos/koi-ascii|koi-ascii]] |
+| kubernetes operator | [[skills/kubernetes-operator|kubernetes-operator]] |
+| kubernetesoperator | [[skills/kubernetes-operator|kubernetes-operator]] |
+| local ai agent | [[projetos/local-ai-agent|local-ai-agent]] |
+| localaiagent | [[projetos/local-ai-agent|local-ai-agent]] |
+| mcp server builder | [[skills/mcp-server-builder|mcp-server-builder]] |
+| mcpserverbuilder | [[skills/mcp-server-builder|mcp-server-builder]] |
+| meu perfil | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
+| migration architect | [[skills/migration-architect|migration-architect]] |
+| migrationarchitect | [[skills/migration-architect|migration-architect]] |
+| minecraft agent | [[projetos/minecraft-agent|minecraft-agent]] |
+| minecraft diamond agent | [[projetos/minecraft-agent|minecraft-agent]] |
+| minecraftagent | [[projetos/minecraft-agent|minecraft-agent]] |
+| monorepo navigator | [[skills/monorepo-navigator|monorepo-navigator]] |
+| monoreponavigator | [[skills/monorepo-navigator|monorepo-navigator]] |
+| ms365 tenant manager | [[skills/ms365-tenant-manager|ms365-tenant-manager]] |
+| ms365tenantmanager | [[skills/ms365-tenant-manager|ms365-tenant-manager]] |
+| named persona adversarial review | [[skills/named-persona-adversarial-review|named-persona-adversarial-review]] |
+| namedpersonaadversarialreview | [[skills/named-persona-adversarial-review|named-persona-adversarial-review]] |
+| observability designer | [[skills/observability-designer|observability-designer]] |
+| observabilitydesigner | [[skills/observability-designer|observability-designer]] |
+| oeste da bahia | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
+| open chess | [[projetos/OpenChess|OpenChess]] |
+| openchess | [[projetos/OpenChess|OpenChess]] |
+| overreact | [[projetos/overreact|overreact]] |
+| pale blue dot | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
+| pale blue dot agua alimento | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
+| palebluedotaguaalimento | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
+| perfil github | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
+| performance | [[projetos/Performance|Performance]] |
+| performance profiler | [[skills/performance-profiler|performance-profiler]] |
+| performanceprofiler | [[skills/performance-profiler|performance-profiler]] |
+| pj bl ra1 jokenpo | [[projetos/PjBL-RA1-Jokenpo|PjBL-RA1-Jokenpo]] |
+| pjbl-ra1-jokenpo | [[projetos/PjBL-RA1-Jokenpo|PjBL-RA1-Jokenpo]] |
+| pjblra1jokenpo | [[projetos/PjBL-RA1-Jokenpo|PjBL-RA1-Jokenpo]] |
+| player de musica | [[projetos/godrify|godrify]] |
+| ponytail | [[skills/ponytail|ponytail]] |
+| ponytail audit | [[skills/ponytail-audit|ponytail-audit]] |
+| ponytail debt | [[skills/ponytail-debt|ponytail-debt]] |
+| ponytail gain | [[skills/ponytail-gain|ponytail-gain]] |
+| ponytail help | [[skills/ponytail-help|ponytail-help]] |
+| ponytail review | [[skills/ponytail-review|ponytail-review]] |
+| ponytailaudit | [[skills/ponytail-audit|ponytail-audit]] |
+| ponytaildebt | [[skills/ponytail-debt|ponytail-debt]] |
+| ponytailgain | [[skills/ponytail-gain|ponytail-gain]] |
+| ponytailhelp | [[skills/ponytail-help|ponytail-help]] |
+| ponytailreview | [[skills/ponytail-review|ponytail-review]] |
+| portfolio | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
+| portfolio | [[projetos/Resume-Portifolio|Resume-Portifolio]] |
+| portifolio | [[projetos/Resume-Portifolio|Resume-Portifolio]] |
+| pr review expert | [[skills/pr-review-expert|pr-review-expert]] |
+| profile readme | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
+| prreviewexpert | [[skills/pr-review-expert|pr-review-expert]] |
+| pulsehook api | [[projetos/pulsehook-api|pulsehook-api]] |
+| pulsehookapi | [[projetos/pulsehook-api|pulsehook-api]] |
+| rag architect | [[skills/rag-architect|rag-architect]] |
+| ragarchitect | [[skills/rag-architect|rag-architect]] |
+| readme do perfil | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
+| receiving code review | [[skills/receiving-code-review|receiving-code-review]] |
+| receivingcodereview | [[skills/receiving-code-review|receiving-code-review]] |
+| red team | [[skills/red-team|red-team]] |
+| redteam | [[skills/red-team|red-team]] |
+| remove guardian developer semgrep rule | [[skills/remove-guardian-developer-semgrep-rule|remove-guardian-developer-semgrep-rule]] |
+| removeguardiandevelopersemgreprule | [[skills/remove-guardian-developer-semgrep-rule|remove-guardian-developer-semgrep-rule]] |
+| requesting code review | [[skills/requesting-code-review|requesting-code-review]] |
+| requestingcodereview | [[skills/requesting-code-review|requesting-code-review]] |
+| resume | [[projetos/Resume-Portifolio|Resume-Portifolio]] |
+| resume claude | [[projetos/Resume-Portifolio-Claude|Resume-Portifolio-Claude]] |
+| resume portifolio | [[projetos/Resume-Portifolio|Resume-Portifolio]] |
+| resume portifolio claude | [[projetos/Resume-Portifolio-Claude|Resume-Portifolio-Claude]] |
+| resume-portifolio-claude | [[projetos/Resume-Portifolio-Claude|Resume-Portifolio-Claude]] |
+| resumeportifolio | [[projetos/Resume-Portifolio|Resume-Portifolio]] |
+| resumeportifolioclaude | [[projetos/Resume-Portifolio-Claude|Resume-Portifolio-Claude]] |
+| revisao app | [[projetos/revisao-app|revisao-app]] |
+| revisao-app | [[projetos/revisao-app|revisao-app]] |
+| revisaoapp | [[projetos/revisao-app|revisao-app]] |
+| runbook generator | [[skills/runbook-generator|runbook-generator]] |
+| runbookgenerator | [[skills/runbook-generator|runbook-generator]] |
+| rust slint | [[projetos/godrify|godrify]] |
+| secrets vault manager | [[skills/secrets-vault-manager|secrets-vault-manager]] |
+| secretsvaultmanager | [[skills/secrets-vault-manager|secrets-vault-manager]] |
+| security pen testing | [[skills/security-pen-testing|security-pen-testing]] |
+| securitypentesting | [[skills/security-pen-testing|security-pen-testing]] |
+| self eval | [[skills/self-eval|self-eval]] |
+| selfeval | [[skills/self-eval|self-eval]] |
+| senior architect | [[skills/senior-architect|senior-architect]] |
+| senior backend | [[skills/senior-backend|senior-backend]] |
+| senior computer vision | [[skills/senior-computer-vision|senior-computer-vision]] |
+| senior data engineer | [[skills/senior-data-engineer|senior-data-engineer]] |
+| senior data scientist | [[skills/senior-data-scientist|senior-data-scientist]] |
+| senior devops | [[skills/senior-devops|senior-devops]] |
+| senior frontend | [[skills/senior-frontend|senior-frontend]] |
+| senior fullstack | [[skills/senior-fullstack|senior-fullstack]] |
+| senior ml engineer | [[skills/senior-ml-engineer|senior-ml-engineer]] |
+| senior prompt engineer | [[skills/senior-prompt-engineer|senior-prompt-engineer]] |
+| senior qa | [[skills/senior-qa|senior-qa]] |
+| senior secops | [[skills/senior-secops|senior-secops]] |
+| senior security | [[skills/senior-security|senior-security]] |
+| seniorarchitect | [[skills/senior-architect|senior-architect]] |
+| seniorbackend | [[skills/senior-backend|senior-backend]] |
+| seniorcomputervision | [[skills/senior-computer-vision|senior-computer-vision]] |
+| seniordataengineer | [[skills/senior-data-engineer|senior-data-engineer]] |
+| seniordatascientist | [[skills/senior-data-scientist|senior-data-scientist]] |
+| seniordevops | [[skills/senior-devops|senior-devops]] |
+| seniorfrontend | [[skills/senior-frontend|senior-frontend]] |
+| seniorfullstack | [[skills/senior-fullstack|senior-fullstack]] |
+| seniormlengineer | [[skills/senior-ml-engineer|senior-ml-engineer]] |
+| seniorpromptengineer | [[skills/senior-prompt-engineer|senior-prompt-engineer]] |
+| seniorqa | [[skills/senior-qa|senior-qa]] |
+| seniorsecops | [[skills/senior-secops|senior-secops]] |
+| seniorsecurity | [[skills/senior-security|senior-security]] |
+| sharex ai study | [[projetos/sharex-ai-study|sharex-ai-study]] |
+| sharexaistudy | [[projetos/sharex-ai-study|sharex-ai-study]] |
+| ship gate | [[skills/ship-gate|ship-gate]] |
+| shipgate | [[skills/ship-gate|ship-gate]] |
+| site estudo | [[projetos/site-estudo|site-estudo]] |
+| site-estudo | [[projetos/site-estudo|site-estudo]] |
+| siteestudo | [[projetos/site-estudo|site-estudo]] |
+| skill security auditor | [[skills/skill-security-auditor|skill-security-auditor]] |
+| skill tester | [[skills/skill-tester|skill-tester]] |
+| skillsecurityauditor | [[skills/skill-security-auditor|skill-security-auditor]] |
+| skilltester | [[skills/skill-tester|skill-tester]] |
+| slime display | [[projetos/slime-display|slime-display]] |
+| slimedisplay | [[projetos/slime-display|slime-display]] |
+| slo architect | [[skills/slo-architect|slo-architect]] |
+| sloarchitect | [[skills/slo-architect|slo-architect]] |
+| smart shuffle for spicetify | [[projetos/smart-shuffle-for-spicetify|smart-shuffle-for-spicetify]] |
+| smartshuffleforspicetify | [[projetos/smart-shuffle-for-spicetify|smart-shuffle-for-spicetify]] |
+| spec driven workflow | [[skills/spec-driven-workflow|spec-driven-workflow]] |
+| specdrivenworkflow | [[skills/spec-driven-workflow|spec-driven-workflow]] |
+| spotify | [[projetos/godrify|godrify]] |
+| sql database assistant | [[skills/sql-database-assistant|sql-database-assistant]] |
+| sql ra2 vault | [[projetos/SQL_RA2_Vault|SQL_RA2_Vault]] |
+| sql_ra2_vault | [[projetos/SQL_RA2_Vault|SQL_RA2_Vault]] |
+| sqldatabaseassistant | [[skills/sql-database-assistant|sql-database-assistant]] |
+| sqlra2vault | [[projetos/SQL_RA2_Vault|SQL_RA2_Vault]] |
+| stripe integration expert | [[skills/stripe-integration-expert|stripe-integration-expert]] |
+| stripeintegrationexpert | [[skills/stripe-integration-expert|stripe-integration-expert]] |
+| subagent driven development | [[skills/subagent-driven-development|subagent-driven-development]] |
+| subagentdrivendevelopment | [[skills/subagent-driven-development|subagent-driven-development]] |
+| superdesign | [[skills/superdesign|superdesign]] |
+| systematic debugging | [[skills/systematic-debugging|systematic-debugging]] |
+| systematicdebugging | [[skills/systematic-debugging|systematic-debugging]] |
+| tc tracker | [[skills/tc-tracker|tc-tracker]] |
+| tctracker | [[skills/tc-tracker|tc-tracker]] |
+| tdd guide | [[skills/tdd-guide|tdd-guide]] |
+| tddguide | [[skills/tdd-guide|tdd-guide]] |
+| tech debt tracker | [[skills/tech-debt-tracker|tech-debt-tracker]] |
+| tech stack evaluator | [[skills/tech-stack-evaluator|tech-stack-evaluator]] |
+| techdebttracker | [[skills/tech-debt-tracker|tech-debt-tracker]] |
+| techstackevaluator | [[skills/tech-stack-evaluator|tech-stack-evaluator]] |
+| test driven development | [[skills/test-driven-development|test-driven-development]] |
+| testdrivendevelopment | [[skills/test-driven-development|test-driven-development]] |
+| threat detection | [[skills/threat-detection|threat-detection]] |
+| threatdetection | [[skills/threat-detection|threat-detection]] |
+| trabalho ra2 programacao imperativa | [[projetos/Trabalho-RA2-Programacao-Imperativa|Trabalho-RA2-Programacao-Imperativa]] |
+| trabalho-ra2-programacao-imperativa | [[projetos/Trabalho-RA2-Programacao-Imperativa|Trabalho-RA2-Programacao-Imperativa]] |
+| trabalhora2programacaoimperativa | [[projetos/Trabalho-RA2-Programacao-Imperativa|Trabalho-RA2-Programacao-Imperativa]] |
+| unreal mcp | [[skills/unreal-mcp|unreal-mcp]] |
+| unreal skill | [[skills/unreal-skill|unreal-skill]] |
+| unrealmcp | [[skills/unreal-mcp|unreal-mcp]] |
+| unrealskill | [[skills/unreal-skill|unreal-skill]] |
+| using git worktrees | [[skills/using-git-worktrees|using-git-worktrees]] |
+| using superpowers | [[skills/using-superpowers|using-superpowers]] |
+| usinggitworktrees | [[skills/using-git-worktrees|using-git-worktrees]] |
+| usingsuperpowers | [[skills/using-superpowers|using-superpowers]] |
+| vagas publico | [[projetos/job-bot-public|job-bot-public]] |
+| verification before completion | [[skills/verification-before-completion|verification-before-completion]] |
+| verificationbeforecompletion | [[skills/verification-before-completion|verification-before-completion]] |
+| voxy | [[projetos/voxy|voxy]] |
+| writing plans | [[skills/writing-plans|writing-plans]] |
+| writing skills | [[skills/writing-skills|writing-skills]] |
+| writingplans | [[skills/writing-plans|writing-plans]] |
+| writingskills | [[skills/writing-skills|writing-skills]] |
