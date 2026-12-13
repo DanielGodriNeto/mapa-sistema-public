@@ -6,6 +6,8 @@ ultimo_commit: 2026-11-15 chore - add .gitignore
 stack: [python, powershell, javascript]
 categoria: ferramentas
 estado: ativo
+apelidos: claude skills, claudeskills
+proximo_passo: verificar
 ---
 # claude-skills
 

@@ -6,6 +6,8 @@ ultimo_commit: 2026-10-16 docs(readme) - summarize pre-registered results, metho
 stack: [python, powershell]
 categoria: negocios
 estado: ativo
+apelidos: overreact
+proximo_passo: verificar
 ---
 # overreact
 

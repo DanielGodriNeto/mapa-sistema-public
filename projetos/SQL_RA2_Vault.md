@@ -6,6 +6,8 @@ ultimo_commit: 2026-11-15 chore - add .gitignore
 stack: []
 categoria: faculdade
 estado: ativo
+apelidos: sql ra2 vault, sqlra2vault, sql_ra2_vault
+proximo_passo: verificar
 ---
 # SQL_RA2_Vault
 

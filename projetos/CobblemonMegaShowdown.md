@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
 stack: [java/gradle, java, javascript]
 categoria: minecraft
 estado: ativo
+apelidos: cobblemon mega showdown, cobblemonmegashowdown
+proximo_passo: verificar
 ---
 # CobblemonMegaShowdown
 

@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
 stack: [html]
 categoria: web-sites
 estado: ativo
+apelidos: ascii lab, asciilab, ascii-lab
+proximo_passo: verificar
 ---
 # ascii-lab
 

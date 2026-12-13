@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-13 docs(readme) - add certification showcase README with 
 stack: [python, html, sql]
 categoria: estudos
 estado: concluido
+apelidos: hacker rank sql basic, hackerranksqlbasic
+proximo_passo: verificar
 ---
 # HackerRank-SQL-Basic
 

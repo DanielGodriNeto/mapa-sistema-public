@@ -6,6 +6,8 @@ ultimo_commit: 2026-11-30 chore - keep local handoff notes out of the repo
 stack: [python, html, javascript]
 categoria: faculdade
 estado: ativo
+apelidos: pale blue dot agua alimento, palebluedotaguaalimento, pale blue dot, iwpi, oeste da bahia, competicao, agua e alimento
+proximo_passo: verificar
 ---
 # pale-blue-dot-agua-alimento
 

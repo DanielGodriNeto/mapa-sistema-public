@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-08 test(diligence) - add pytest suite for PII/secret scan
 stack: [python, powershell]
 categoria: ia-agentes
 estado: ativo
+apelidos: local ai agent, localaiagent
+proximo_passo: verificar
 ---
 # local-ai-agent
 

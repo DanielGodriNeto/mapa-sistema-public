@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-12 Merge docs/research-2 - research for issues 10, 48 and
 stack: [rust, javascript, html]
 categoria: outros
 estado: a-definir
+apelidos: godri
+proximo_passo: verificar
 ---
 # Godri
 

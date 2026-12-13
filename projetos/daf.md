@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-06 chore - save pending work
 stack: [html]
 categoria: ferramentas
 estado: ativo
+apelidos: daf, daf + whisper
+proximo_passo: verificar
 ---
 # daf
 

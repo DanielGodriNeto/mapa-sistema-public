@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
 stack: [python]
 categoria: terceiros
 estado: ativo
+apelidos: exercism python, exercismpython, exercism-python
+proximo_passo: verificar
 ---
 # Exercism-python
 

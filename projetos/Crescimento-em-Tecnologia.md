@@ -2,10 +2,12 @@
 tipo: projeto
 repo: DanielGodriNeto/Crescimento-em-Tecnologia
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-13 docs(handoff) - add catalogation handoff for HackerRank SQL Basic
+ultimo_commit: 2026-12-13 feat(scripts) - add official LinkedIn REST API v202610 OAuth publisher
 stack: [html, python, javascript]
 categoria: carreira
 estado: ativo
+apelidos: crescimento em tecnologia, crescimentoemtecnologia, crescimento-em-tecnologia
+proximo_passo: verificar
 ---
 # Crescimento-em-Tecnologia
 

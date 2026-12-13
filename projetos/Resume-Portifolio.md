@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
 stack: [javascript, html, python]
 categoria: carreira
 estado: ativo
+apelidos: resume portifolio, resumeportifolio, daniel godri neto — portfolio, curriculo, resume, portfolio, portifolio
+proximo_passo: verificar
 ---
 # Resume-Portifolio
 
@@ -14,4 +16,3 @@ Portfólio principal trilíngue (PT/EN/JP) em HTML, CSS e JS, sem build. Foi fei
 
 ## Relacionados
 [[projetos/Resume-Portifolio-Claude|Resume-Portifolio-Claude]]
-[[projetos/Resume-Portifolio-Vagas|Resume-Portifolio-Vagas]]

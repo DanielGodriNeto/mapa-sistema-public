@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-06 docs - add all 43 atomic Obsidian study notes covering
 stack: [html]
 categoria: outros
 estado: a-definir
+apelidos: aws cloud practitioner essentials, awscloudpractitioneressentials
+proximo_passo: verificar
 ---
 # AWS-Cloud-Practitioner-Essentials
 

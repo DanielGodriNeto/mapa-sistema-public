@@ -6,6 +6,8 @@ ultimo_commit: 2026-10-17 docs - real screenshot in README
 stack: [typescript]
 categoria: ferramentas
 estado: ativo
+apelidos: context coach, contextcoach, context-coach
+proximo_passo: verificar
 ---
 # context-coach
 

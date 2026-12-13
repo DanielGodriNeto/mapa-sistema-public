@@ -2,10 +2,12 @@
 tipo: projeto
 repo: DanielGodriNeto/pulsehook-api
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-08 docs(release) - update README, CHANGELOG, SVGs and Swagger preview for v0.3.0
+ultimo_commit: 2026-12-13 docs(graph) - add architectural project-graph INDEX
 stack: [python]
 categoria: ferramentas
 estado: ativo
+apelidos: pulsehook api, pulsehookapi
+proximo_passo: verificar
 ---
 # pulsehook-api
 
@@ -18,4 +20,3 @@ API SaaS multi-container em FastAPI + Pydantic v2 + PostgreSQL 16 construída de
 
 ## Relacionados
 - [[projetos/Crescimento-em-Tecnologia|Crescimento-em-Tecnologia]]
-- [[projetos/Resume-Portifolio-Vagas|Resume-Portifolio-Vagas]]

@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
 stack: [python, powershell]
 categoria: ferramentas
 estado: ativo
+apelidos: sharex ai study, sharexaistudy, ai study overlay
+proximo_passo: verificar
 ---
 # sharex-ai-study
 

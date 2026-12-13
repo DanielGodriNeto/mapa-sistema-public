@@ -6,6 +6,8 @@ ultimo_commit: 2026-11-15 feat - lagoa de carpas ASCII
 stack: [html]
 categoria: web-sites
 estado: concluido
+apelidos: koi ascii, koiascii, koi-ascii
+proximo_passo: verificar
 ---
 # koi-ascii
 

@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
 stack: [python]
 categoria: jogos
 estado: ativo
+apelidos: jogo battleship, jogobattleship, jogo-battleship
+proximo_passo: verificar
 ---
 # Jogo-battleship
 

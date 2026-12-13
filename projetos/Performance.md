@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
 stack: [java/gradle, java, python]
 categoria: minecraft
 estado: ativo
+apelidos: performance, gpu terrain
+proximo_passo: verificar
 ---
 # Performance
 

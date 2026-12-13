@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-08 fix(app) - render newlines cleanly in Prompt Diff and 
 stack: [html]
 categoria: estudos
 estado: concluido
+apelidos: ai fluency framework foundations, aifluencyframeworkfoundations
+proximo_passo: verificar
 ---
 # AI-Fluency-Framework-Foundations
 

@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
 stack: [node, typescript, html, javascript]
 categoria: web-sites
 estado: ativo
+apelidos: open chess, openchess
+proximo_passo: verificar
 ---
 # OpenChess
 

@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
 stack: [javascript, html, python]
 categoria: carreira
 estado: ativo
+apelidos: resume portifolio claude, resumeportifolioclaude, resume-portifolio-claude, curriculo claude, resume claude
+proximo_passo: verificar
 ---
 # Resume-Portifolio-Claude
 

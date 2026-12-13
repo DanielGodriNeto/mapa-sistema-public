@@ -6,6 +6,8 @@ ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
 stack: [c]
 categoria: faculdade
 estado: concluido
+apelidos: trabalho ra2 programacao imperativa, trabalhora2programacaoimperativa, trabalho-ra2-programacao-imperativa
+proximo_passo: verificar
 ---
 # Trabalho-RA2-Programacao-Imperativa
 
