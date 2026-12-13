@@ -2,12 +2,13 @@
 
 Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 
-41 projetos, 102 skills.
+42 projetos, 102 skills.
 
 ## Projetos
 
 ### carreira
 
+- [[projetos/badgify|badgify]] — ativo · PUBLIC · [python]
 - [[projetos/Crescimento-em-Tecnologia|Crescimento-em-Tecnologia]] — ativo · PUBLIC · [html, python, javascript]
 - [[projetos/DanielGodriNeto|DanielGodriNeto]] — ativo · PUBLIC · [python]
 - [[projetos/job-bot-public|job-bot-public]] — ativo · PUBLIC · [python, powershell]
@@ -228,6 +229,8 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | azure cloud architect | [[skills/azure-cloud-architect|azure-cloud-architect]] |
 | azurecloudarchitect | [[skills/azure-cloud-architect|azure-cloud-architect]] |
 | badges | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
+| badges | [[projetos/badgify|badgify]] |
+| badgify | [[projetos/badgify|badgify]] |
 | brag | [[skills/brag|brag]] |
 | brag slim | [[skills/brag-slim|brag-slim]] |
 | bragslim | [[skills/brag-slim|brag-slim]] |
@@ -236,6 +239,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | browserautomation | [[skills/browser-automation|browser-automation]] |
 | candidaturas publico | [[projetos/job-bot-public|job-bot-public]] |
 | certificados | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
+| certificate badges | [[projetos/badgify|badgify]] |
 | changelog generator | [[skills/changelog-generator|changelog-generator]] |
 | changeloggenerator | [[skills/changelog-generator|changelog-generator]] |
 | chaos engineering | [[skills/chaos-engineering|chaos-engineering]] |
@@ -422,6 +426,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | securitypentesting | [[skills/security-pen-testing|security-pen-testing]] |
 | self eval | [[skills/self-eval|self-eval]] |
 | selfeval | [[skills/self-eval|self-eval]] |
+| selos | [[projetos/badgify|badgify]] |
 | senior architect | [[skills/senior-architect|senior-architect]] |
 | senior backend | [[skills/senior-backend|senior-backend]] |
 | senior computer vision | [[skills/senior-computer-vision|senior-computer-vision]] |
@@ -455,6 +460,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | site estudo | [[projetos/site-estudo|site-estudo]] |
 | site-estudo | [[projetos/site-estudo|site-estudo]] |
 | siteestudo | [[projetos/site-estudo|site-estudo]] |
+| skill de badges | [[projetos/badgify|badgify]] |
 | skill security auditor | [[skills/skill-security-auditor|skill-security-auditor]] |
 | skill tester | [[skills/skill-tester|skill-tester]] |
 | skillsecurityauditor | [[skills/skill-security-auditor|skill-security-auditor]] |
