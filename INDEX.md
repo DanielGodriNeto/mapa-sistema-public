@@ -2,7 +2,7 @@
 
 Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 
-44 projetos, 102 skills.
+45 projetos, 102 skills.
 
 ## Projetos
 
@@ -20,6 +20,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 
 - [[projetos/AI-Fluency-Framework-Foundations|AI-Fluency-Framework-Foundations]] — concluido · PUBLIC · [html]
 - [[projetos/HackerRank-SQL-Basic|HackerRank-SQL-Basic]] — concluido · PUBLIC · [python, html, sql]
+- [[projetos/TAU-Introduction-to-Playwright|TAU-Introduction-to-Playwright]] — concluido · PUBLIC · [html, typescript]
 
 ### faculdade
 
@@ -339,6 +340,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | installmfw | [[skills/install-mfw|install-mfw]] |
 | interview system designer | [[skills/interview-system-designer|interview-system-designer]] |
 | interviewsystemdesigner | [[skills/interview-system-designer|interview-system-designer]] |
+| introduction to playwright | [[projetos/TAU-Introduction-to-Playwright|TAU-Introduction-to-Playwright]] |
 | iwpi | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
 | job bot public | [[projetos/job-bot-public|job-bot-public]] |
 | jobbotpublic | [[projetos/job-bot-public|job-bot-public]] |
@@ -383,6 +385,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | pjbl-ra1-jokenpo | [[projetos/PjBL-RA1-Jokenpo|PjBL-RA1-Jokenpo]] |
 | pjblra1jokenpo | [[projetos/PjBL-RA1-Jokenpo|PjBL-RA1-Jokenpo]] |
 | player de musica | [[projetos/godrify|godrify]] |
+| playwright intro | [[projetos/TAU-Introduction-to-Playwright|TAU-Introduction-to-Playwright]] |
 | ponytail | [[skills/ponytail|ponytail]] |
 | ponytail audit | [[skills/ponytail-audit|ponytail-audit]] |
 | ponytail debt | [[skills/ponytail-debt|ponytail-debt]] |
@@ -492,6 +495,8 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | superdesign | [[skills/superdesign|superdesign]] |
 | systematic debugging | [[skills/systematic-debugging|systematic-debugging]] |
 | systematicdebugging | [[skills/systematic-debugging|systematic-debugging]] |
+| tau cdc03542 | [[projetos/TAU-Introduction-to-Playwright|TAU-Introduction-to-Playwright]] |
+| tau intro playwright | [[projetos/TAU-Introduction-to-Playwright|TAU-Introduction-to-Playwright]] |
 | tc tracker | [[skills/tc-tracker|tc-tracker]] |
 | tctracker | [[skills/tc-tracker|tc-tracker]] |
 | tdd guide | [[skills/tdd-guide|tdd-guide]] |

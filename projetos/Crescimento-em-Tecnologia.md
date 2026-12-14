@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/Crescimento-em-Tecnologia
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-13 docs(claude) - add project context
+ultimo_commit: 2026-12-14 docs(index) - mark TAU-Introduction-to-Playwright catalog completed
 stack: [html, python, javascript]
 categoria: carreira
 estado: ativo

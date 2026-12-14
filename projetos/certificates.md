@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/certificates
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-14 docs(readme) - add English certificates
+ultimo_commit: 2026-12-14 docs(readme) - link TAU-Introduction-to-Playwright notes
 stack: []
 categoria: carreira
 estado: ativo
