@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/Jogo-battleship
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-14 docs(claude) - add project context
+ultimo_commit: 2026-12-14 test(verify) - add terminal game verification harness
 stack: [python]
 categoria: jogos
 estado: ativo
@@ -25,5 +25,9 @@ Batalha Naval em Python: versão de terminal com cores ANSI (batalha_naval.py) e
 
 ## Última atividade
 2026-12-14 (docs). Último código: 2026-06-11.
+
+## Verificação
+- `.claude/skills/verify-jogo-battleship/` dirige `batalha_naval.py` por stdin: `python .claude/skills/verify-jogo-battleship/drive.py` (commit c539a8e, local, sem push).
+- Não cobre Pygame nem fim de partida.
 
 ## Relacionados
