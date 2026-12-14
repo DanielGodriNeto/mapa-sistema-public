@@ -16,7 +16,7 @@ Batalha Naval em Python: versão de terminal com cores ANSI (batalha_naval.py) e
 
 ## Estado
 - Ativo. Último código em 2026-06-11; último commit em 2026-12-14 (docs).
-- Remote GitLab: visibilidade não verificada. Só commit local nesta rodada.
+- Remote GitLab público: https://gitlab.com/Mancato/Jogo-battleship (histórico varrido, sem segredos; docs enviados em 2026-12-14).
 
 ## Caminhos-chave
 - `<local>` (versão terminal)

@@ -16,7 +16,7 @@ GPU Terrain: mod para Minecraft 26.2 em Java 25 que renderiza o terreno com cull
 
 ## Estado
 - Ativo. Branch de culling (`gpu-terrain-culling-impl`) mesclada na master em 2026-09-12.
-- Remote GitLab: visibilidade não verificada. Só commit local nesta rodada.
+- Remote GitLab público: https://gitlab.com/Mancato/Godri-Culling (histórico varrido, sem segredos; docs enviados em 2026-12-14).
 
 ## Caminhos-chave
 - `<local>` (mod)
