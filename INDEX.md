@@ -2,13 +2,14 @@
 
 Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 
-42 projetos, 102 skills.
+44 projetos, 102 skills.
 
 ## Projetos
 
 ### carreira
 
 - [[projetos/badgify|badgify]] — ativo · PUBLIC · [python]
+- [[projetos/certificates|certificates]] — ativo · PUBLIC · []
 - [[projetos/Crescimento-em-Tecnologia|Crescimento-em-Tecnologia]] — ativo · PUBLIC · [html, python, javascript]
 - [[projetos/DanielGodriNeto|DanielGodriNeto]] — ativo · PUBLIC · [python]
 - [[projetos/job-bot-public|job-bot-public]] — ativo · PUBLIC · [python, powershell]
@@ -72,6 +73,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 - [[projetos/godri|godri]] — a-definir · PUBLIC · [rust, javascript, html]
 - [[projetos/honeyfile-guard|honeyfile-guard]] — a-definir · PUBLIC · [python, powershell]
 - [[projetos/inbox-cursos-clipper|inbox-cursos-clipper]] — a-definir · PUBLIC · [javascript]
+- [[projetos/preditor-futebol|preditor-futebol]] — a-definir · PUBLIC · [python]
 
 ### terceiros
 
@@ -230,6 +232,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | azurecloudarchitect | [[skills/azure-cloud-architect|azure-cloud-architect]] |
 | badges | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
 | badges | [[projetos/badgify|badgify]] |
+| badges | [[projetos/certificates|certificates]] |
 | badgify | [[projetos/badgify|badgify]] |
 | brag | [[skills/brag|brag]] |
 | brag slim | [[skills/brag-slim|brag-slim]] |
@@ -238,8 +241,11 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | browser automation | [[skills/browser-automation|browser-automation]] |
 | browserautomation | [[skills/browser-automation|browser-automation]] |
 | candidaturas publico | [[projetos/job-bot-public|job-bot-public]] |
+| catalogo de certificados | [[projetos/certificates|certificates]] |
 | certificados | [[projetos/DanielGodriNeto|DanielGodriNeto]] |
+| certificados | [[projetos/certificates|certificates]] |
 | certificate badges | [[projetos/badgify|badgify]] |
+| certificates | [[projetos/certificates|certificates]] |
 | changelog generator | [[skills/changelog-generator|changelog-generator]] |
 | changeloggenerator | [[skills/changelog-generator|changelog-generator]] |
 | chaos engineering | [[skills/chaos-engineering|chaos-engineering]] |

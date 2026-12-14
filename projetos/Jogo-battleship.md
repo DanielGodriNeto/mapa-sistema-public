@@ -2,16 +2,28 @@
 tipo: projeto
 repo: DanielGodriNeto/Jogo-battleship
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-06 docs - add CLAUDE.md and codegraph index ignore
+ultimo_commit: 2026-12-14 docs(claude) - add project context
 stack: [python]
 categoria: jogos
 estado: ativo
 apelidos: jogo battleship, jogobattleship, jogo-battleship
-proximo_passo: verificar
+proximo_passo: verificar com o usuário
 ---
 # Jogo-battleship
 
 ## Resumo
 Batalha Naval em Python: versão de terminal com cores ANSI (batalha_naval.py) e um simulador tático em Pygame, com sprites e README.
+
+## Estado
+- Ativo. Último código em 2026-06-11; último commit em 2026-12-14 (docs).
+- Remote GitLab: visibilidade não verificada. Só commit local nesta rodada.
+
+## Caminhos-chave
+- `<local>` (versão terminal)
+- `<local>` (simulador Pygame)
+- `<local> battleship\`
+
+## Última atividade
+2026-12-14 (docs). Último código: 2026-06-11.
 
 ## Relacionados
