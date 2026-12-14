@@ -27,7 +27,7 @@ Batalha Naval em Python: versão de terminal com cores ANSI (batalha_naval.py) e
 2026-12-14 (docs). Último código: 2026-06-11.
 
 ## Verificação
-- `.claude/skills/verify-jogo-battleship/` dirige `batalha_naval.py` por stdin: `python .claude/skills/verify-jogo-battleship/drive.py` (commit c539a8e, local, sem push).
+- `.claude/skills/verify-jogo-battleship/` dirige `batalha_naval.py` por stdin: `python .claude/skills/verify-jogo-battleship/drive.py` (commit c539a8e, enviado).
 - Não cobre Pygame nem fim de partida.
 
 ## Relacionados
