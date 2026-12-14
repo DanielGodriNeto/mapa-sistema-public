@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/OpenChess
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-14 docs(claude) - add project context
+ultimo_commit: 2026-12-14 docs(claude) - remove local path
 stack: [node, typescript, html, javascript]
 categoria: web-sites
 estado: ativo
