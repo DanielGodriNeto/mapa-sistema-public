@@ -2,9 +2,13 @@
 
 Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 
-45 projetos, 102 skills.
+46 projetos, 102 skills.
 
 ## Projetos
+
+### automacao-ia
+
+- [[projetos/opencode-subagent-mesh|opencode-subagent-mesh]] — ativo · PUBLIC · [powershell]
 
 ### carreira
 
@@ -223,6 +227,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | asteroids no scratch | [[projetos/asteroids-scratch|asteroids-scratch]] |
 | asteroids scratch | [[projetos/asteroids-scratch|asteroids-scratch]] |
 | asteroidsscratch | [[projetos/asteroids-scratch|asteroids-scratch]] |
+| auditor | [[projetos/opencode-subagent-mesh|opencode-subagent-mesh]] |
 | aula agentes ia | [[projetos/aula-agentes-ia|aula-agentes-ia]] |
 | aulaagentesia | [[projetos/aula-agentes-ia|aula-agentes-ia]] |
 | aws cloud practitioner essentials | [[projetos/AWS-Cloud-Practitioner-Essentials|AWS-Cloud-Practitioner-Essentials]] |
@@ -309,6 +314,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | exercismpython | [[projetos/Exercism-python|Exercism-python]] |
 | exercize 8 functions | [[projetos/Exercize 8 functions|Exercize 8 functions]] |
 | exercize8functions | [[projetos/Exercize 8 functions|Exercize 8 functions]] |
+| fallback | [[projetos/opencode-subagent-mesh|opencode-subagent-mesh]] |
 | feature flags architect | [[skills/feature-flags-architect|feature-flags-architect]] |
 | featureflagsarchitect | [[skills/feature-flags-architect|feature-flags-architect]] |
 | finishing a development branch | [[skills/finishing-a-development-branch|finishing-a-development-branch]] |
@@ -370,9 +376,11 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | namedpersonaadversarialreview | [[skills/named-persona-adversarial-review|named-persona-adversarial-review]] |
 | observability designer | [[skills/observability-designer|observability-designer]] |
 | observabilitydesigner | [[skills/observability-designer|observability-designer]] |
+| oc-subagent | [[projetos/opencode-subagent-mesh|opencode-subagent-mesh]] |
 | oeste da bahia | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
 | open chess | [[projetos/OpenChess|OpenChess]] |
 | openchess | [[projetos/OpenChess|OpenChess]] |
+| opencode-subagent-mesh | [[projetos/opencode-subagent-mesh|opencode-subagent-mesh]] |
 | overreact | [[projetos/overreact|overreact]] |
 | pale blue dot | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
 | pale blue dot agua alimento | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
@@ -492,6 +500,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | stripeintegrationexpert | [[skills/stripe-integration-expert|stripe-integration-expert]] |
 | subagent driven development | [[skills/subagent-driven-development|subagent-driven-development]] |
 | subagentdrivendevelopment | [[skills/subagent-driven-development|subagent-driven-development]] |
+| subagentes | [[projetos/opencode-subagent-mesh|opencode-subagent-mesh]] |
 | superdesign | [[skills/superdesign|superdesign]] |
 | systematic debugging | [[skills/systematic-debugging|systematic-debugging]] |
 | systematicdebugging | [[skills/systematic-debugging|systematic-debugging]] |
