@@ -176,7 +176,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 - [[skills/add-and-validate-guardian-developer-semgrep-rule|add-and-validate-guardian-developer-semgrep-rule]] (plugin:semgrep) — write a custom semgrep rule with the user, add it to guardian in either user or repo scope, and prove it fires
 - [[skills/install-mfw|install-mfw]] (plugin:semgrep) — Install the mfw (Semgrep Malware Firewall) CLI via the curl|sh installer and walk the user through setup — tru
 - [[skills/remove-guardian-developer-semgrep-rule|remove-guardian-developer-semgrep-rule]] (plugin:semgrep) — Remove a custom Semgrep rule from Guardian — list what is installed, work out which file holds the rule, and d
-- [[skills/superdesign|superdesign]] (plugin:superdesign) — Design or redesign frontend UI, presentations, and graphics on the Superdesign canvas with a choice of leading
+- [[skills/superdesign|superdesign]] (plugin:superdesign) (desativada) — Design or redesign frontend UI, presentations, and graphics on the Superdesign canvas with a choice of leading
 - [[skills/brainstorming|brainstorming]] (plugin:superpowers) — You MUST use this before any creative work - creating features, building components, adding functionality, mod
 - [[skills/diagnosing-superpowers|diagnosing-superpowers]] (plugin:superpowers) — Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored pl
 - [[skills/dispatching-parallel-agents|dispatching-parallel-agents]] (plugin:superpowers) — Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies
@@ -501,7 +501,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | subagent driven development | [[skills/subagent-driven-development|subagent-driven-development]] |
 | subagentdrivendevelopment | [[skills/subagent-driven-development|subagent-driven-development]] |
 | subagentes | [[projetos/opencode-subagent-mesh|opencode-subagent-mesh]] |
-| superdesign | [[skills/superdesign|superdesign]] |
+| superdesign | [[skills/superdesign|superdesign]] (desativada) |
 | systematic debugging | [[skills/systematic-debugging|systematic-debugging]] |
 | systematicdebugging | [[skills/systematic-debugging|systematic-debugging]] |
 | tau cdc03542 | [[projetos/TAU-Introduction-to-Playwright|TAU-Introduction-to-Playwright]] |
