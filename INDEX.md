@@ -2,12 +2,13 @@
 
 Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 
-46 projetos, 102 skills.
+47 projetos, 102 skills.
 
 ## Projetos
 
 ### automacao-ia
 
+- [[projetos/ai-orchestration-playbook|ai-orchestration-playbook]] — ativo · PUBLIC · [python]
 - [[projetos/opencode-subagent-mesh|opencode-subagent-mesh]] — ativo · PUBLIC · [powershell]
 
 ### carreira
@@ -212,6 +213,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | ai fluency framework foundations | [[projetos/AI-Fluency-Framework-Foundations|AI-Fluency-Framework-Foundations]] |
 | ai security | [[skills/ai-security|ai-security]] |
 | ai study overlay | [[projetos/sharex-ai-study|sharex-ai-study]] |
+| ai-orchestration-playbook | [[projetos/ai-orchestration-playbook|ai-orchestration-playbook]] |
 | aifluencyframeworkfoundations | [[projetos/AI-Fluency-Framework-Foundations|AI-Fluency-Framework-Foundations]] |
 | aisecurity | [[skills/ai-security|ai-security]] |
 | akko he tool | [[projetos/akko-he-tool|akko-he-tool]] |
@@ -381,6 +383,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | open chess | [[projetos/OpenChess|OpenChess]] |
 | openchess | [[projetos/OpenChess|OpenChess]] |
 | opencode-subagent-mesh | [[projetos/opencode-subagent-mesh|opencode-subagent-mesh]] |
+| orquestracao subagentes | [[projetos/ai-orchestration-playbook|ai-orchestration-playbook]] |
 | overreact | [[projetos/overreact|overreact]] |
 | pale blue dot | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
 | pale blue dot agua alimento | [[projetos/pale-blue-dot-agua-alimento|pale-blue-dot-agua-alimento]] |
@@ -392,6 +395,8 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | pj bl ra1 jokenpo | [[projetos/PjBL-RA1-Jokenpo|PjBL-RA1-Jokenpo]] |
 | pjbl-ra1-jokenpo | [[projetos/PjBL-RA1-Jokenpo|PjBL-RA1-Jokenpo]] |
 | pjblra1jokenpo | [[projetos/PjBL-RA1-Jokenpo|PjBL-RA1-Jokenpo]] |
+| playbook | [[projetos/ai-orchestration-playbook|ai-orchestration-playbook]] |
+| playbook publico | [[projetos/ai-orchestration-playbook|ai-orchestration-playbook]] |
 | player de musica | [[projetos/godrify|godrify]] |
 | playwright intro | [[projetos/TAU-Introduction-to-Playwright|TAU-Introduction-to-Playwright]] |
 | ponytail | [[skills/ponytail|ponytail]] |
