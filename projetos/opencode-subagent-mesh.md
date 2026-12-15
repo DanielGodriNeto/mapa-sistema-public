@@ -2,12 +2,12 @@
 tipo: projeto
 repo: DanielGodriNeto/opencode-subagent-mesh
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-14 docs - document session id reuse and strict -NoFallback
+ultimo_commit: 2026-12-15 fix(wrapper) - share failure test, sanitize retry error, keep array telemetry
 stack: [powershell]
 categoria: automacao-ia
 estado: ativo
 apelidos: opencode-subagent-mesh, subagentes, oc-subagent, fallback, auditor
-proximo_passo: revisar weekly-*.md semanalmente via oc-weekly-report.ps1
+proximo_passo: recalibrar a partir da telemetria do oc-audit
 ---
 # opencode-subagent-mesh
 
@@ -19,6 +19,15 @@ Correções publicadas em 2026-12-14:
 - Saída do subagente aparada (menos tokens devolvidos).
 - Stdin fechado na chamada, evitando travar à espera de entrada.
 - OpenCode com servidor MCP codegraph e junções das skills do Claude.
+
+## Tiers e roteamento
+- `d1`: `opencode-go/hy4-flash` (edições mecânicas, command gate).
+- `d2` e `d3`: `opencode-go/deepseek-v4.1-flash` (d2 com testes; d3 com testes primeiro e `diagnosing-bugs`).
+- `d3x`: `opencode-go/qwen4-max` (escalonamento raro do D3).
+- Agentes extras: `art` (`deepseek-v4.1-flash`), `reviewer` (`glm-5.3-flash`), `scout` (`hy4-flash`).
+- Escalonamento: máximo 3 tentativas (tier, mesmo agente com o erro, próximo tier) e então `ESCALATE` com o último erro.
+- Tabela de roteamento oficial em `<local>`.
+- Próximo passo: recalibrar os tiers a partir da telemetria do `oc-audit`.
 
 ## Caminhos-chave
 - `<local>`
