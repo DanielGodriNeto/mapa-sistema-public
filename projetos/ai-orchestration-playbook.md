@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/ai-orchestration-playbook
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-15 docs - simplify chart path in rationale
+ultimo_commit: 2026-12-15 chore - ignore codegraph index
 stack: [python]
 categoria: automacao-ia
 estado: ativo

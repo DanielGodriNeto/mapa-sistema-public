@@ -2,7 +2,7 @@
 tipo: projeto
 repo: DanielGodriNeto/claude-skills
 visibilidade: PUBLIC
-ultimo_commit: 2026-12-15 docs - refresh README and link third-party agents and skills
+ultimo_commit: 2026-12-15 docs - add multitasking rule to routing guide
 stack: [python, powershell, javascript]
 categoria: ferramentas
 estado: ativo

@@ -76,7 +76,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 ### outros
 
 - [[projetos/AWS-Cloud-Practitioner-Essentials|AWS-Cloud-Practitioner-Essentials]] — concluido · PUBLIC · [html]
-- [[projetos/godri|godri]] — a-definir · PUBLIC · [rust, javascript, html]
+- [[projetos/godri|godri]] — ativo · PUBLIC · [rust, javascript, html]
 - [[projetos/honeyfile-guard|honeyfile-guard]] — a-definir · PUBLIC · [python, powershell]
 - [[projetos/inbox-cursos-clipper|inbox-cursos-clipper]] — a-definir · PUBLIC · [javascript]
 - [[projetos/preditor-futebol|preditor-futebol]] — a-definir · PUBLIC · [python]
@@ -376,6 +376,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | ms365tenantmanager | [[skills/ms365-tenant-manager|ms365-tenant-manager]] |
 | named persona adversarial review | [[skills/named-persona-adversarial-review|named-persona-adversarial-review]] |
 | namedpersonaadversarialreview | [[skills/named-persona-adversarial-review|named-persona-adversarial-review]] |
+| navegador | [[projetos/godri|godri]] |
 | observability designer | [[skills/observability-designer|observability-designer]] |
 | observabilitydesigner | [[skills/observability-designer|observability-designer]] |
 | oc-subagent | [[projetos/opencode-subagent-mesh|opencode-subagent-mesh]] |
@@ -509,6 +510,7 @@ Gerado por `scripts/mapa_sync.py`. Não editar à mão: edite as notas.
 | superdesign | [[skills/superdesign|superdesign]] (desativada) |
 | systematic debugging | [[skills/systematic-debugging|systematic-debugging]] |
 | systematicdebugging | [[skills/systematic-debugging|systematic-debugging]] |
+| tandem | [[projetos/godri|godri]] |
 | tau cdc03542 | [[projetos/TAU-Introduction-to-Playwright|TAU-Introduction-to-Playwright]] |
 | tau intro playwright | [[projetos/TAU-Introduction-to-Playwright|TAU-Introduction-to-Playwright]] |
 | tc tracker | [[skills/tc-tracker|tc-tracker]] |
